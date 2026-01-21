@@ -10,7 +10,7 @@ public class Main {
     public static Connection getConnection() throws SQLException {
         String url = "jdbc:postgresql://localhost:5432/assignment3";
         String user = "postgres";
-        String password = "Coolking@2003";
+        String password = "123456";
 
         try {
             Class.forName("org.postgresql.Driver");
